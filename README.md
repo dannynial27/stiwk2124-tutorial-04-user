@@ -1,0 +1,28 @@
+## Your Info:
+1. Matric Number:
+1. Name:
+
+## Objective:
+Learn how to build a simple Spring Boot backend application that performs CRUD operations for managing `User` data using a RESTful API. This is part of Assignment-1 training.
+
+## Instruction:
+
+1. Refer to Assignment-1.
+2. You need to develop CRUD operations for managing `User` data using Spring Boot.
+
+## Submission
+
+1. Add your matric number and name.
+2. Upload all the source codes in this repo.
+3. Screenshot the output from the browser. Display in README.md.
+4. List the endpoints.
+5. SQL command.
+
+## SQL Command for creating User table
+
+## SQL Command for inserting User data
+
+## List the endpoints
+
+## Output from the browser
+
