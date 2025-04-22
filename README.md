@@ -21,7 +21,17 @@ Learn how to build a simple Spring Boot backend application that performs CRUD o
 
 ## SQL Command for creating User table
 
+CREATE TABLE users (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    email VARCHAR(255) NOT NULL
+);
+
 ## SQL Command for inserting User data
+
+INSERT INTO users (name, email) VALUES
+('John Doe', 'john.doe@example.com'),
+('Jane Smith', 'jane.smith@example.com');
 
 ## List the endpoints
 
