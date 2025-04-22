@@ -35,5 +35,12 @@ INSERT INTO users (name, email) VALUES
 
 ## List the endpoints
 
+| Method | Endpoint         | Description            |
+|--------|------------------|------------------------|
+| GET    | `/api/users`     | Retrieve all users     |
+| GET    | `/api/users/{id}`| Retrieve a user by ID  |
+| POST   | `/api/users`     | Create a new user      |
+| PUT    | `/api/users/{id}`| Update an existing user|
+| DELETE | `/api/users/{id}`| Delete a user by ID    |
 ## Output from the browser
 
