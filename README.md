@@ -43,4 +43,12 @@ INSERT INTO users (name, email) VALUES
 | PUT    | `/api/users/{id}`| Update an existing user|
 | DELETE | `/api/users/{id}`| Delete a user by ID    |
 ## Output from the browser
+![Screenshot (298)](https://github.com/user-attachments/assets/75631bfc-101f-4a9f-a3b0-72776c512736)
+![Screenshot (299)](https://github.com/user-attachments/assets/d27928d5-47a8-408d-9d3e-f2aa4d9c6e26)
+![Screenshot 2025-04-23 000727](https://github.com/user-attachments/assets/0be1370e-70f7-41f1-8037-20fe5949d1f9)
+![Screenshot 2025-04-23 000949](https://github.com/user-attachments/assets/5be193f2-97bb-4f43-a639-36ecfa0c4ac6)
+![Screenshot 2025-04-23 000517](https://github.com/user-attachments/assets/16a5c6e0-0cd1-44a8-9589-c4fd88930b2d)
+![Screenshot (300)](https://github.com/user-attachments/assets/eb6c6217-e102-4aca-bb9e-824db5bf4a33)
+![Screenshot (301)](https://github.com/user-attachments/assets/3eca1514-747b-41a8-b27e-bcad6faa77f2)
+![Screenshot 2025-04-23 001226](https://github.com/user-attachments/assets/a8cb57ee-21a1-4271-b412-7b4ede938c05)
 
